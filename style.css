@@ -1,0 +1,19 @@
+body {
+  background-color: #fff;
+}
+
+main {
+  padding-bottom: 2rem;
+}
+
+.hero-section {
+  min-height: 70vh;
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("https://picsum.photos/seed/cafe-hero/1600/900");
+
+  background-size: cover;
+  background-position: center;
+}
